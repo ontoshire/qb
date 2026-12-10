@@ -1,0 +1,21 @@
+# Ontoshire publishing manifest — a MIRROR.
+#
+# This repository contains no RDF. RDF Data Cube Vocabulary is published by
+# somebody else; the manifest names their canonical URL and Ontoshire fetches
+# it unchanged at publish time. Nothing here is a fork, and nothing here is
+# maintained by Ontoshire.
+#
+# Source:  http://purl.org/linked-data/cube
+# Licence: PDDL 1.0 — http://www.opendatacommons.org/licenses/pddl/1.0/
+
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<> a dcat:Catalog ;
+    dcat:dataset <#onto> .
+
+<#onto> a dcat:Dataset ;
+    dcterms:title "RDF Data Cube Vocabulary" ;
+    dcterms:identifier <http://purl.org/linked-data/cube#> ;
+    dcterms:license <http://www.opendatacommons.org/licenses/pddl/1.0/> ;
+    dcat:distribution [ dcat:downloadURL <http://purl.org/linked-data/cube> ] .
