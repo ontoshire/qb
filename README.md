@@ -8,7 +8,7 @@ when a version is published.
 
 | | |
 |---|---|
-| Source | <http://purl.org/linked-data/cube> |
+| Source | <https://purl.org/linked-data/cube> |
 | Ontology IRI | `http://purl.org/linked-data/cube#` |
 | Licence | [PDDL 1.0](http://www.opendatacommons.org/licenses/pddl/1.0/) |
 
